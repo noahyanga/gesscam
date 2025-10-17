@@ -70,7 +70,7 @@ const Footer = () => {
             <div className="group flex items-start space-x-3 p-2 -ml-2 rounded-lg hover:bg-white/5 transition-all duration-200">
               <MapPin className="w-5 h-5 text-ss-yellow flex-shrink-0 mt-1 group-hover:scale-110 transition-transform duration-200" />
               <div className="text-lg text-gray-100 group-hover:text-ss-yellow transition-colors duration-200">
-                <p>192 Dagmar Street</p>
+                <p>129 Dagmar Street</p>
                 <p>Winnipeg, Manitoba</p>
                 <p>R3A 0Z3</p>
               </div>
