@@ -428,28 +428,32 @@ export default function GalleryPageClient({ galleryContent, initialImages, categ
           <CategorySidebar categories={categories} basePath="gallery" />
 
 
-          <section className="py-16 bg-gradient-to-b from-ss-white to-ss-blue/10 w-full md:w-3/4 px-4 sm:px-6 md:px-8">
+          <section className="py-16 bg-slate-100 w-full md:w-full px-4 sm:px-6 md:px-8">
             <div className="container mx-auto px-4">
-              <h2 className="text-3xl sm:text-5xl font-semibold text-center mb-6">Community Photos</h2>
+              <h2 className="text-3xl sm:text-5xl font-semibold text-center mb-6">All Photos</h2>
 
-              {/* Search and Sort */}
-              <div className="flex flex-col sm:flex-row items-center justify-between mb-6 space-y-4 sm:space-y-0 sm:space-x-4">
-                <input
-                  type="text"
-                  value={searchTerm}
-                  onChange={(e) => setSearchTerm(e.target.value)}
-                  placeholder="Search for images..."
-                  className="w-full sm:flex-1 p-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-blue-500"
 
-                />
-                <select
-                  value={sortOrder}
-                  onChange={(e) => setSortOrder(e.target.value)}
-                  className="w-full sm:w-auto p-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-blue-500"
-                >
-                  <option value="newest">Newest to Oldest</option>
-                  <option value="oldest">Oldest to Newest</option>
-                </select>
+              <div className="mt-10 mb-8 px-4">
+
+                {/* Search and Sort */}
+                <div className="flex flex-col sm:flex-row gap-4 w-3/5 mx-auto">
+                  <input
+                    type="text"
+                    value={searchTerm}
+                    onChange={(e) => setSearchTerm(e.target.value)}
+                    placeholder="Search for images..."
+                    className="w-full sm:flex-1 p-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-blue-500"
+
+                  />
+                  <select
+                    value={sortOrder}
+                    onChange={(e) => setSortOrder(e.target.value)}
+                    className="w-full sm:w-auto p-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-blue-500"
+                  >
+                    <option value="newest">Newest to Oldest</option>
+                    <option value="oldest">Oldest to Newest</option>
+                  </select>
+                </div>
               </div>
 
 
@@ -470,7 +474,7 @@ export default function GalleryPageClient({ galleryContent, initialImages, categ
                                 src={item.imageUrl}
                                 alt={item.title}
                                 fill
-                                className="w-full h-auto aspect-[4/3] object-cover"
+                                className="w-11/12 h-auto aspect-[4/3] object-cover"
                               />
                             </div>
                           </CardHeader>

@@ -60,6 +60,8 @@ export default function HeroSection({
           />
         )}
       </div>
+      <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-ss-yellow via-ss-white to-ss-yellow opacity-100" />
+      <div className="absolute bottom-0 left-0 w-full h-3 bg-gradient-to-r from-ss-yellow via-ss-white to-ss-yellow opacity-100" />
 
       {/* Content */}
       <motion.div

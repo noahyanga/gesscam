@@ -464,7 +464,7 @@ export default function NewsPageClient({ newsContent, initialPosts, categories }
         <main className="flex-grow p-4">
           {/* Search Bar and Filter */}
           <section className="container mx-auto px-4 mt-8">
-            <h2 className="text-4xl font-bold text-center mb-4">News Feed</h2>
+            <h2 className="text-3xl sm:text-5xl font-semibold text-center mb-6">News Feed</h2>
             <div className="flex justify-evenly">
               <input
                 type="text"

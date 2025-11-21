@@ -59,6 +59,10 @@ const MenuBar = ({ editor }: { editor: any }) => {
 		return null;
 	}
 
+
+
+
+
 	return (
 		<div className="border-b p-2 mb-4 flex flex-wrap gap-2">
 			<Button
@@ -144,9 +148,6 @@ export default function NewsCategoryPageClient({ newsContent, initialPosts, cate
 		image: null, // Initial value is null
 		categories: [],
 	});
-
-
-
 
 	// Search and Filter States
 	const [searchQuery, setSearchQuery] = useState("");
@@ -429,6 +430,14 @@ export default function NewsCategoryPageClient({ newsContent, initialPosts, cate
 				<main className="flex-grow p-4">
 					{/* Search Bar and Filter */}
 					<section className="container mx-auto px-4 mt-8">
+
+						<>
+							{currentCategory && (
+								<h2 className="text-3xl sm:text-5xl font-semibold text-center mb-6">
+									{currentCategory.name} Posts
+								</h2>
+							)}
+						</>
 						<div className="flex justify-evenly">
 							<input
 								type="text"

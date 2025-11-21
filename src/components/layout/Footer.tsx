@@ -5,7 +5,7 @@ const Footer = () => {
   return (
     <footer id="contact" className="relative bg-gradient-to-t from-ss-blue to-ss-blue/90 text-ss-white">
       {/* Decorative top border */}
-      <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-ss-yellow via-ss-white to-ss-yellow opacity-100" />
+      <div className="absolute top-0 left-0 w-full h-3 bg-gradient-to-r from-ss-yellow via-ss-white to-ss-yellow opacity-100" />
 
       <div className="container mx-auto px-6 py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">

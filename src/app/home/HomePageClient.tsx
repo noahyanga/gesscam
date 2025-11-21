@@ -221,6 +221,8 @@ export default function HomePageClient({ homeContent, homePosts, newsPosts }: Ho
     onUpdate: ({ editor }) => {
       setDraftContent(editor.getHTML());
     },
+    immediatelyRender: false,
+
   });
 
   // New post editor
@@ -235,6 +237,7 @@ export default function HomePageClient({ homeContent, homePosts, newsPosts }: Ho
     onUpdate: ({ editor }) => {
       setNewPost({ ...newPost, content: editor.getHTML() });
     },
+    immediatelyRender: false,
   });
 
   // Edit post editor
@@ -249,6 +252,7 @@ export default function HomePageClient({ homeContent, homePosts, newsPosts }: Ho
     onUpdate: ({ editor }) => {
       setEditPostContent(editor.getHTML());
     },
+    immediatelyRender: false,
   });
 
   // News slider state
